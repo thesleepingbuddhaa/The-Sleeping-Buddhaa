@@ -459,6 +459,136 @@ body{background-image:none!important;background-attachment:scroll!important}
   #fragrances{padding-bottom:76px}
 }
 
+
+/* 2026 clean retail refresh: white, product-first visual system */
+:root{
+  --ink:#171717!important;
+  --paper:#ffffff!important;
+  --muted:#707070!important;
+  --line:#e8e8e8!important;
+  --white:#ffffff!important;
+  --card:#ffffff!important;
+  --card-radius:0px!important;
+  --soft-shadow:none!important;
+}
+html,body{background:#fff!important;color:#171717!important}
+body{background-image:none!important;font-family:Arial,Helvetica,sans-serif!important}
+.announcement{background:#171717!important;color:#fff!important;padding:9px 14px!important;font-size:10px!important;letter-spacing:.12em!important}
+.header{
+  position:sticky!important;top:0!important;z-index:20!important;
+  background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  border-bottom:1px solid #e8e8e8!important;padding:18px 5vw!important;
+}
+.brand{
+  color:#171717!important;font-family:Arial,Helvetica,sans-serif!important;
+  font-size:clamp(17px,1.7vw,23px)!important;font-weight:700!important;
+  letter-spacing:.12em!important;text-transform:uppercase!important;line-height:1!important;
+}
+.nav{color:#333!important;font-weight:500!important;gap:clamp(12px,2vw,26px)!important;font-size:10px!important;letter-spacing:.09em!important}
+.nav a:hover{color:#888!important}
+.cart-button,.button{
+  border:1px solid #171717!important;border-radius:0!important;background:#fff!important;
+  color:#171717!important;font-weight:500!important;padding:12px 17px!important;
+}
+.cart-button:hover,.button:hover{background:#171717!important;color:#fff!important;border-color:#171717!important}
+.hero{
+  min-height:0!important;grid-template-columns:1fr 1fr!important;gap:4vw!important;
+  padding:54px 5vw 58px!important;background:#fff!important;overflow:hidden!important;
+}
+.hero:before,.hero:after{display:none!important;content:none!important}
+.hero-copy{max-width:620px!important}
+.hero .eyebrow{color:#777!important;font-weight:500!important;max-width:none!important;letter-spacing:.16em!important}
+.hero h1{
+  color:#171717!important;font-family:Georgia,'Times New Roman',serif!important;
+  font-size:clamp(48px,6.4vw,84px)!important;font-weight:400!important;
+  line-height:.98!important;letter-spacing:-.045em!important;text-transform:none!important;
+  transform:none!important;margin:20px 0!important;
+}
+.hero h1 span,.hero h1 em{display:inline!important;color:#171717!important;font-style:normal!important}
+.hero h1 em:before{content:" "!important}
+.hero .hero-tagline{font-family:Arial,Helvetica,sans-serif!important;font-style:normal!important;color:#666!important;font-size:15px!important;letter-spacing:0!important;line-height:1.7!important}
+.hero .button.primary{background:#171717!important;color:#fff!important;border:1px solid #171717!important;border-radius:0!important;padding:14px 22px!important}
+.hero .button.primary:hover{background:#444!important;border-color:#444!important}
+.hero-side-note{border-left:1px solid #ccc!important;color:#777!important;font-weight:400!important;letter-spacing:.12em!important}
+.hero-art{min-height:360px!important;background:#f7f7f7!important;overflow:hidden!important}
+.hero-buddha-mark{inset:5%!important}
+.hero-logo{max-height:420px!important;filter:none!important;mix-blend-mode:multiply!important;opacity:1!important}
+.hero-orbit,.hero-brush{display:none!important}
+.section{background:#fff!important;padding:58px 5vw 72px!important}
+.section-head{margin-bottom:28px!important}
+.section-head h2,.section h2,.story h2{color:#171717!important;font-family:Georgia,'Times New Roman',serif!important;font-weight:400!important;letter-spacing:-.025em!important}
+.section .eyebrow,.story .eyebrow{color:#777!important}
+.note{color:#777!important}
+.category-grid{gap:18px!important}
+.category-art{
+  border-radius:0!important;aspect-ratio:4/5!important;padding:16px!important;
+  background:#f3f3f3!important;overflow:hidden!important;
+}
+.category-art:before{display:none!important}
+.category-art img{transition:transform .35s ease!important}
+.category-art span{
+  color:#171717!important;background:rgba(255,255,255,.94)!important;
+  padding:10px 12px!important;font:500 15px Arial,Helvetica,sans-serif!important;
+  letter-spacing:.01em!important;
+}
+.category-card p{color:#707070!important}
+.category-link{color:#171717!important;border-color:#171717!important;font-weight:500!important}
+.products{gap:18px!important}
+.product{
+  background:#fff!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;padding:0!important;transform:none!important;
+}
+.product:hover{box-shadow:none!important;border-color:transparent!important;transform:none!important}
+.product-image{
+  border-radius:0!important;background:#f4f4f4!important;
+  aspect-ratio:4/5!important;
+}
+.product-image>img{border-radius:0!important;object-fit:cover!important}
+.product-info{padding:13px 0 15px!important;gap:8px!important}
+.product-info h3{font:500 15px Arial,Helvetica,sans-serif!important;color:#171717!important}
+.product-info p{font-size:12px!important;color:#777!important}
+.product-info .price{color:#171717!important;font-weight:500!important}
+.product .add{
+  background:#fff!important;color:#171717!important;border:1px solid #d8d8d8!important;
+  border-radius:0!important;padding:12px!important;font-size:10px!important;
+}
+.product .add:hover{background:#171717!important;color:#fff!important;border-color:#171717!important}
+.demo-tag{background:#fff!important;color:#171717!important}
+.story{background:#fff!important;border-top:1px solid #e8e8e8!important;border-bottom:1px solid #e8e8e8!important;padding:52px 5vw!important}
+.story p{color:#707070!important}
+.footer{background:#fff!important;color:#777!important;border-top:0!important;padding:28px 5vw!important}
+.drawer{background:#fff!important}
+.drawer-head{border-color:#e8e8e8!important}
+.drawer h2{color:#171717!important}
+.field input,.field select,.field textarea{border-color:#ddd!important;border-radius:0!important}
+.checkout{background:#171717!important;border-radius:0!important}
+.bag-float{background:#171717!important;border-color:#171717!important;border-radius:0!important;box-shadow:none!important}
+.detail-back{border-radius:0!important}
+.detail-main-image{background:#f4f4f4!important;border-radius:0!important}
+.detail-info h2{color:#171717!important;font-family:Georgia,'Times New Roman',serif!important;font-weight:400!important}
+.detail-add{background:#171717!important;border-color:#171717!important;border-radius:0!important}
+.gallery-thumb{border-radius:0!important}
+.category-destination{border-top:1px solid #eee!important}
+#fragrances .section-head:after{display:none!important}
+@media(max-width:700px){
+ .header{position:relative!important;padding:15px 5vw!important}
+ .brand{font-size:16px!important;letter-spacing:.07em!important}
+ .hero{grid-template-columns:1fr!important;padding:38px 5vw 42px!important;gap:24px!important}
+ .hero-art{min-height:260px!important;order:-1!important}
+ .hero h1{font-size:clamp(44px,12vw,66px)!important}
+ .section{padding:42px 5vw 54px!important}
+ .category-grid{gap:12px!important}
+ .category-art{border-radius:0!important}
+ .category-art span{font-size:13px!important;padding:8px 10px!important}
+ .products{gap:14px!important}
+ .product{padding:0!important}
+ .product-info h3{font-size:14px!important}
+ .product .add{font-size:9px!important;padding:11px 7px!important}
+ .story{padding:38px 5vw!important}
+ .footer{padding:24px 5vw!important}
+}
+@media(min-width:1200px){.products{gap:20px!important}}
+
 </style>
 </head>
 <body>
